@@ -197,9 +197,3 @@ Antes de rodar o script, verifique se os seguintes requisitos estão atendidos:
 
 ![](https://i.imgur.com/IhRQF7h.png)
 
-## Possíveis Erros e Soluções
-Caso ocorra algum erro durante a execução, verifique:
-- Se o PowerShell tem permissão para executar scripts (`Set-ExecutionPolicy RemoteSigned` pode ser necessário).
-- Se todas as variáveis de ambiente estão configuradas corretamente.
-- Se os pacotes exigidos estão instalados e atualizados.
-
