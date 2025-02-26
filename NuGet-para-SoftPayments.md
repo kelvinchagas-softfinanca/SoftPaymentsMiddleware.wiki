@@ -1,5 +1,9 @@
 # Configuração do NuGet para SoftPayments
 
+## Objetivo ##
+
+Orientar a configuração e automação do processo de publicação de pacotes NuGet. Após definir corretamente a fonte do NuGet e ajustar o script do PowerShell conforme necessário, a execução do comando `deploy.ps1` será suficiente para empacotar e publicar automaticamente os pacotes, tornando-os disponíveis no **NuGet Package Manager**.
+
 ## Adicionando a Fonte dos Packages
 
 Para adicionar a fonte do NuGet para os pacotes do SoftPayments, execute o seguinte comando no terminal:
